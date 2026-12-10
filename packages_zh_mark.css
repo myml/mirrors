@@ -67,7 +67,7 @@ a[href="http://mirror.xeonbd.com/deepin/beige/"] { padding: 3px; color: white; b
 /* url: http://mirror.yandex.ru/mirrors/deepin/packages/beige/ msg: 404 Not Found */
 a[href="http://mirror.yandex.ru/mirrors/deepin/packages/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: http://mirrors.163.com/deepin/beige/ msg: 404 Not Found */
+/* url: http://mirrors.163.com/deepin/beige/ msg: Head "http://mirrors.163.com/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="http://mirrors.163.com/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: http://mirrors.aliyun.com/deepin/beige/ msg: 404 Not Found */
@@ -187,7 +187,7 @@ a[href="https://mirrors.hit.edu.cn/deepin/beige/"] { padding: 3px; color: white;
 /* url: https://mirrors.huaweicloud.com/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.huaweicloud.com/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.hust.edu.cn/deepin/beige/ msg: Head "https://mirrors.hust.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": EOF */
+/* url: https://mirrors.hust.edu.cn/deepin/beige/ msg: Head "https://mirrors.hust.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="https://mirrors.hust.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.ic.unicamp.br/deepin/beige/ msg: 404 Not Found */
