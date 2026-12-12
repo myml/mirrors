@@ -106,7 +106,7 @@ a[href="http://mirrors.tuna.tsinghua.edu.cn/deepin/beige/"] { padding: 3px; colo
 /* url: http://mirrors.ustc.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="http://mirrors.ustc.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: http://mirrors.zju.edu.cn/deepin/beige/ msg: 404 Not Found */
+/* url: http://mirrors.zju.edu.cn/deepin/beige/ msg: Head "http://mirrors.zju.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": read tcp 10.1.0.55:47674->210.32.159.60:80: read: connection reset by peer */
 a[href="http://mirrors.zju.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: http://tux.rainside.sk/deepin/beige/ msg: 404 Not Found */
@@ -157,7 +157,7 @@ a[href="https://mirror.sysu.edu.cn/deepin/beige/"] { padding: 3px; color: white;
 /* url: https://mirror.unesp.br/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirror.unesp.br/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.163.com/deepin/beige/ msg: 404 Not Found */
+/* url: https://mirrors.163.com/deepin/beige/ msg: Head "https://mirrors.163.com/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="https://mirrors.163.com/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.aliyun.com/deepin/beige/ msg: 404 Not Found */
@@ -208,13 +208,13 @@ a[href="https://mirrors.netix.net/deepin/beige/"] { padding: 3px; color: white; 
 /* url: https://mirrors.nju.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.nju.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: Head "https://mirrors.qlu.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
+/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.qlu.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.shanghaitech.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.shanghaitech.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/ msg: 404 Not Found */
+/* url: https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/ msg: Head "https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.ustc.edu.cn/deepin/beige/ msg: 404 Not Found */
