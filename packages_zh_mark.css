@@ -28,7 +28,7 @@ a[href="http://ftp.lysator.liu.se/pub/deepin/packages/beige"] { padding: 3px; co
 /* url: http://ftp.nluug.nl/os/Linux/distr/deepin/beige/ msg: 404 Not Found */
 a[href="http://ftp.nluug.nl/os/Linux/distr/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: http://ftp.riken.go.jp/Linux/deepin/beige/ msg: 404 Not Found */
+/* url: http://ftp.riken.go.jp/Linux/deepin/beige/ msg: Head "http://ftp.riken.go.jp/Linux/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="http://ftp.riken.go.jp/Linux/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: http://ftp.sjtu.edu.cn/deepin/beige/ msg: 404 Not Found */
@@ -208,10 +208,10 @@ a[href="https://mirrors.netix.net/deepin/beige/"] { padding: 3px; color: white; 
 /* url: https://mirrors.nju.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.nju.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: 404 Not Found */
+/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: Head "https://mirrors.qlu.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
 a[href="https://mirrors.qlu.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.shanghaitech.edu.cn/deepin/beige/ msg: 404 Not Found */
+/* url: https://mirrors.shanghaitech.edu.cn/deepin/beige/ msg: Head "https://mirrors.shanghaitech.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": remote error: tls: internal error */
 a[href="https://mirrors.shanghaitech.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/ msg: 404 Not Found */
