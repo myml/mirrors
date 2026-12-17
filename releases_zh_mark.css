@@ -1,10 +1,19 @@
 /* url: http://ftp.riken.go.jp/Linux/deepin-cd/ msg: Head "http://ftp.riken.go.jp/Linux/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
 a[href="http://ftp.riken.go.jp/Linux/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
 
+/* url: http://mirrors.163.com/deepin-cd/ msg: Head "http://mirrors.163.com/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
+a[href="http://mirrors.163.com/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
+
 /* url: http://mirrors.aliyun.com/deepin-cd/ msg: Head "http://iso-osm.mirrors.aliyuncs.com/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": dial tcp 8.132.237.172:80: connect: connection refused */
 a[href="http://mirrors.aliyun.com/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirror.lzu.edu.cn/deepin-cd/ msg: 404 Not Found */
+/* url: http://mirrors.hust.edu.cn/deepin-cd/ msg: Head "http://mirrors.hust.edu.cn/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
+a[href="http://mirrors.hust.edu.cn/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
+
+/* url: http://mirrors.kernel.org/deepin-cd/ msg: Head "http://mirrors.kernel.org/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
+a[href="http://mirrors.kernel.org/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
+
+/* url: https://mirror.lzu.edu.cn/deepin-cd/ msg: Head "https://mirror.lzu.edu.cn/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": read tcp 10.0.130.28:42406->202.201.2.130:443: read: connection reset by peer */
 a[href="https://mirror.lzu.edu.cn/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.aliyun.com/deepin-cd/ msg: Head "http://iso-osm.mirrors.aliyuncs.com/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": dial tcp 8.132.237.172:80: connect: connection refused */
@@ -15,6 +24,9 @@ a[href="https://mirrors.cqupt.edu.cn/deepin-cd/"] { padding: 3px; color: white; 
 
 /* url: https://mirrors.hust.edu.cn/deepin-cd/ msg: Head "https://mirrors.hust.edu.cn/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
 a[href="https://mirrors.hust.edu.cn/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
+
+/* url: https://mirrors.qlu.edu.cn/deepin-cd/ msg: Head "https://mirrors.qlu.edu.cn/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": context deadline exceeded */
+a[href="https://mirrors.qlu.edu.cn/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.shanghaitech.edu.cn/deepin-cd/ msg: Head "https://mirrors.shanghaitech.edu.cn/deepin-cd/25.0.1/amd64/deepin-desktop-community-25.0.1-amd64.iso": remote error: tls: internal error */
 a[href="https://mirrors.shanghaitech.edu.cn/deepin-cd/"] { padding: 3px; color: white; background-color: gray; }
