@@ -208,7 +208,7 @@ a[href="https://mirrors.netix.net/deepin/beige/"] { padding: 3px; color: white; 
 /* url: https://mirrors.nju.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.nju.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: Head "https://mirrors.qlu.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
+/* url: https://mirrors.qlu.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.qlu.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.shanghaitech.edu.cn/deepin/beige/ msg: Head "https://mirrors.shanghaitech.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": remote error: tls: internal error */
