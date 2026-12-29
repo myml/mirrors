@@ -169,7 +169,7 @@ a[href="https://mirrors.bfsu.edu.cn/deepin/beige/"] { padding: 3px; color: white
 /* url: https://mirrors.c0urier.net/linux/deepin/packages/beige/ msg: 404 Not Found */
 a[href="https://mirrors.c0urier.net/linux/deepin/packages/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.cernet.edu.cn/deepin/beige/ msg: Head "https://mirrors.hust.edu.cn/deepin/beige/dists/apricot/Contents-amd64.gz": EOF */
+/* url: https://mirrors.cernet.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.cernet.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.cicku.me/deepin/beige/ msg: 404 Not Found */
@@ -220,7 +220,7 @@ a[href="https://mirrors.tuna.tsinghua.edu.cn/deepin/beige/"] { padding: 3px; col
 /* url: https://mirrors.ustc.edu.cn/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.ustc.edu.cn/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
-/* url: https://mirrors.volces.com/deepin/beige/ msg: Head "https://mirrors.volces.com/deepin/beige/dists/apricot/Contents-amd64.gz": context deadline exceeded */
+/* url: https://mirrors.volces.com/deepin/beige/ msg: 404 Not Found */
 a[href="https://mirrors.volces.com/deepin/beige/"] { padding: 3px; color: white; background-color: gray; }
 
 /* url: https://mirrors.zju.edu.cn/deepin/beige/ msg: 404 Not Found */
